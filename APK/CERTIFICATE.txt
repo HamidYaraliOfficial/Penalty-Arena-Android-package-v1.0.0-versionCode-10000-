@@ -1,0 +1,30 @@
+Signer #1:
+
+Certificate #1:
+Owner: CN=Hamid Yarali, OU=Penalty Arena, O=Hamid Yarali
+Issuer: CN=Hamid Yarali, OU=Penalty Arena, O=Hamid Yarali
+Serial number: cadbde0328cc0214
+Valid from: Thu Dec 03 08:07:11 UTC 2026 until: Sun Jan 14 08:07:11 UTC 2057
+Certificate fingerprints:
+	 SHA1: 1F:91:86:2A:C1:C7:9D:5B:FE:9C:8E:04:1F:07:D8:75:0F:3E:2B:E5
+	 SHA256: 55:5A:07:CC:26:A6:B2:76:42:87:61:D7:CA:29:ED:0D:16:50:08:0F:42:3A:E5:9D:A0:32:8F:8C:45:D9:A8:82
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 4096-bit RSA key
+Version: 3
+
+Extensions: 
+
+#1: ObjectId: 2.5.29.14 Criticality=false
+SubjectKeyIdentifier [
+KeyIdentifier [
+0000: 9B EB 30 05 D6 49 2D 00   62 C4 83 50 80 52 E7 CC  ..0..I-.b..P.R..
+0010: 8F 4B C0 14                                        .K..
+]
+]
+
+
+	- zipalign verified
+	- signature verified [v2, v3]
+		Subject: CN=Hamid Yarali, OU=Penalty Arena, O=Hamid Yarali
+		SHA256: 555a07cc26a6b276428761d7ca29ed0d1650080f423ae59da0328f8c45d9a882 / SHA384withRSA
+		Expires: Sun Jan 14 08:07:11 UTC 2057

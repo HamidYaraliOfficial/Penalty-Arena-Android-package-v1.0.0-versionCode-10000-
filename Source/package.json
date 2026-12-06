@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "es-check": "^7.2.1",
+    "esbuild": "^0.21.5"
+  },
+  "name": "penalty-arena-android",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-apk.mjs"
+  }
+}
